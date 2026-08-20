@@ -183,9 +183,9 @@ cov:
 waves:
 	@echo ">>> Abriendo formas de onda..."
 	@if command -v verdi >/dev/null 2>&1; then \
-	    verdi -vpd $(WAVES_VPD) &; \
+	    verdi -vpd $(WAVES_VPD) & \
 	else \
-	    dve -vpd $(WAVES_VPD) &; \
+	    dve -vpd $(WAVES_VPD) & \
 	fi
 
 # ---------------------------------------------------------------------------
